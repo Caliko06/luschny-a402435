@@ -6,7 +6,7 @@
 35abb94f3ec3a5122b4a31a31711a6560aa6fcf00292b9a0cd555d1843366652
 ```
 
-`HASHES.sha256.ots` es la prueba OpenTimestamps de esa huella. Se envió el 2026-11-28 a tres calendarios públicos, que la anclan en Bitcoin. Hasta que Bitcoin la confirme, `ots verify` la reporta como pendiente.
+`HASHES.sha256.ots` es la prueba OpenTimestamps de esa huella. Se envió el 2026-11-28 a cuatro calendarios públicos, que la anclan en Bitcoin. Hasta que Bitcoin la confirme, `ots verify` la reporta como pendiente.
 
 Verificación:
 
