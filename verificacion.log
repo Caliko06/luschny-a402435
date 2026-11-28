@@ -1,0 +1,36 @@
+0 2 0 0 0 2
+1 4 0 0 0 8
+2 14 4 15 0 7
+3 8 12 7 3 9
+4 10 0 12 0 10
+5 12 0 12 12 12
+6 6 4 15 0 7
+7 0 12 7 11 9
+8 2 0 0 0 2
+9 4 0 0 0 8
+10 14 4 7 0 7
+11 8 12 15 11 9
+12 10 0 12 0 10
+13 12 0 12 12 12
+14 6 4 7 0 15
+15 0 12 15 3 1
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+LuschnyBoustro.lean
+'LuschnyBridge.diagonal_ode_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+LuschnySeries.lean
+'LuschnyElimination.eliminate_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LuschnyElimination.derivative_tan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LuschnyElimination.tangent_first_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LuschnyCoefficients.normalize_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LuschnyCoefficients.scalar_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LuschnyTangent.integral_and_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LuschnySeries.actual_tangent_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LuschnySeries.convolution_from_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+LuschnyTail.lean
+'LuschnyTail.squared_falling_tail' depends on axioms: [propext, Quot.sound]
+LuschnyEvenCert.lean
+'Luschny.triangle_initial' depends on axioms: [propext, Quot.sound]
+'Luschny.universal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Luschny.unique_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+LuschnyOdd.lean
+'LuschnyOdd.odd_valuation_of_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
